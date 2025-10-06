@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Idioma Efe → Español</title>
+        <link rel="stylesheet" href="/static/styles.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Idioma Efe → Español</h1>
+            <p class="sub">
+                Escribe a la izquierda. Traducción en tiempo real a la derecha.
+            </p>
+        </header>
+        <main>
+            <section class="pane">
+                <label for="efe">Entrada (idioma efe)</label>
+                <textarea
+                    id="efe"
+                    placeholder="yofo quifieferofo cofomerfe"
+                ></textarea>
+                <div class="controls">
+                    <button id="clear">Limpiar</button>
+                    <label class="toggle"
+                        ><input id="serverToggle" type="checkbox" /> Usar API de
+                        servidor</label
+                    >
+                    <div class="controls">
+                        <button id="clear">Limpiar</button>
+                        <label class="toggle"
+                            ><input id="serverToggle" type="checkbox" /> Usar
+                            API de servidor</label
+                        >
+                        <button id="mic">🎙️ Empezar</button>
+                        <label class="toggle"
+                            ><input id="speakOut" type="checkbox" /> Leer en voz
+                            alta</label
+                        >
+                        <span id="status">Detección: —</span>
+                    </div>
+
+                    <span id="status">Detección: —</span>
+                </div>
+            </section>
+            <section class="pane">
+                <label for="decoded">Salida (español)</label>
+                <textarea id="decoded" readonly></textarea>
+                <div class="controls"><button id="copy">Copiar</button></div>
+            </section>
+        </main>
+        <footer>
+            <small>Idempotente, acentos y ü soportados. Regex FTW.</small>
+        </footer>
+        <script src="/static/app.js"></script>
+    </body>
+</html>
